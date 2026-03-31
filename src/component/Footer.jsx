@@ -6,7 +6,7 @@ const Footer = () => {
           {/* Logo & Description */}
           <div className="md:col-span-5">
             <div className="flex items-center gap-3 mb-6">
-              <img src="../../public/logo (1).png" alt="AI Hub Logo" className="h-10 w-auto" />
+              <img src="/logo.png" alt="AI Hub Logo" className="h-10 w-auto" />
               <h2 className="text-3xl font-bold tracking-tighter text-white">
                 AI Hub
               </h2>
@@ -16,14 +16,6 @@ const Footer = () => {
               One subscription. Access to all frontier AI models in a single
               powerful platform.
             </p>
-
-            {/* <div className="mt-8 flex gap-6 text-2xl text-zinc-500">
-                            <a href="#" className="hover:text-red-500 transition-colors"><FaTwitter /></a>
-                            <a href="#" className="hover:text-red-500 transition-colors"><FaGithub /></a>
-                            <a href="#" className="hover:text-red-500 transition-colors"><FaLinkedin /></a>
-                            <a href="#" className="hover:text-red-500 transition-colors"><FaDiscord /></a>
-                            <a href="#" className="hover:text-red-500 transition-colors"><FaYoutube /></a>
-                        </div> */}
           </div>
 
           {/* Quick Links */}

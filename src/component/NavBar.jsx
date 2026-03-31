@@ -1,4 +1,4 @@
-const NavBar = () => {
+const NavBar = ({ carts }) => {
   return (
     <div className="navbar container mx-auto">
       <div className="navbar-start">
@@ -18,8 +18,8 @@ const NavBar = () => {
             <a>Services</a>
           </li>
           <li>
-            <a>Contact</a>
-          </li>
+  <a>Cart ({carts.length})</a>
+</li>
         </ul>
       </div>
       <div className="navbar-end gap-5">
